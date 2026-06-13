@@ -1,0 +1,18 @@
+# Ambiente Virtual local
+venv/
+.venv/
+env/
+
+# Caches do Python e de Testes
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Banco de dados local do Docker (se estiver na mesma pasta)
+.database/
+pgdata/
+
+# Arquivos de configuração local do VS Code
+.vscode/
+.env
