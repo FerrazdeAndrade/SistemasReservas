@@ -1,0 +1,1 @@
+# Reservado para integrações de segurança e autenticação futuras
